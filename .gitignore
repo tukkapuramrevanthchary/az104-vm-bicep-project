@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local env files
+.env
+
+# If you ever add Terraform later
+.terraform/
+*.tfstate
+*.tfstate.*
